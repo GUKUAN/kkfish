@@ -77,7 +77,7 @@
 
 | | |
 |---|---|
-| **Minecraft** | 1.12 – 1.26.3 |
+| **Minecraft** | 1.12 – 26.3 |
 | **平台** | Spigot、Paper、Folia（单 jar） |
 | **经济** | Vault、PlayerPoints |
 | **自定义物品** | ItemsAdder、Oraxen、Nexo、CraftEngine |
