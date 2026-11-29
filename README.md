@@ -77,7 +77,7 @@ Full documentation: [Wiki](https://wiki.bonebbs.cc)
 
 | | |
 |---|---|
-| **Minecraft** | 1.12 – 1.26.3 |
+| **Minecraft** | 1.12 – 26.3 |
 | **Platforms** | Spigot, Paper, Folia (single jar) |
 | **Economy** | Vault, PlayerPoints |
 | **Custom items** | ItemsAdder, Oraxen, Nexo, CraftEngine |
